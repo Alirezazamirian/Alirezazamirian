@@ -20,7 +20,7 @@
 
 #### ☸️ Cloud & Containerization
 - Kubernetes (K8s)
-- Docker
+- Docker, Podman
 - AWS
 
 #### 🔧 Infrastructure as Code & Automation
@@ -29,12 +29,22 @@
 - Bash scripting
 
 #### 💻 Programming
-- Python (Django)
+- Python
+- Go
 - C
 
-#### 🗄 Databases
-- PostgreSQL, MySQL, MongoDB, Oracle
+#### 🗄 Databases & Storage Providers
+- PostgreSQL, MySQL, MongoDB, Oracle, ScyllaDB, Redis
+- Ceph
+- Nexus, Container Registry
 - High Availability setups
+
+#### 🗄 Security
+- SAST, DAST, SCA
+- HIDS, HIPS
+- CIS-based Linux OS & Service Hardening
+- L2 & L3 Firewall
+- HCP Vault
 
 #### ⚖️ Reliability & Performance
 - Load balancing: HAProxy, Nginx, Apache
