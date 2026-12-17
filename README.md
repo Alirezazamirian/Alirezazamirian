@@ -7,7 +7,7 @@
 - 🛠 DevOps / DevSecOps / SRE focused on **scalable infrastructure & platform engineering**
 - 🧠 Strong interest in **efficiency, automation, reliability, and distributed systems**
 - 🐧 Linux-first mindset with deep hands-on experience
-- ⚙️ 2–3 years of practical experience building and maintaining production environments
+- ⚙️ 3 years of practical experience building and maintaining production environments
 - 🎓 Master's level education
 
 ---
